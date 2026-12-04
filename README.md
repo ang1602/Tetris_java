@@ -1,6 +1,6 @@
 # Tetris_java
 
-##Objetivo
+## Objetivo
 
 El objetivo de este proyecto es realizar el juego de Tetris en java utilizando los conceptos de POO ademas de implementar mecanicas nuevas para la jugabilidad de este mismo y su interfas grafica
 
